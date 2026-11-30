@@ -13,16 +13,7 @@
     "clipboardWrite"
   ],
   "host_permissions": [
-    "https://app.element.io/*",
-    "https://*.element.io/*",
-    "https://web.telegram.org/*",
-    "https://discord.com/*",
-    "https://*.discord.com/*",
-    "https://openclaw.org/*",
-    "https://*.openclaw.org/*",
-    "https://hermes-ai.org/*",
-    "https://*.hermes-ai.org/*",
-    "https://*.devtunnels.ms/*"
+    "<all_urls>"
   ],
   "background": {
     "service_worker": "background.js"
@@ -30,16 +21,8 @@
   "content_scripts": [
     {
       "matches": [
-        "https://app.element.io/*",
-        "https://*.element.io/*",
-        "https://web.telegram.org/*",
-        "https://discord.com/*",
-        "https://*.discord.com/*",
-        "https://openclaw.org/*",
-        "https://*.openclaw.org/*",
-        "https://hermes-ai.org/*",
-        "https://*.hermes-ai.org/*",
-        "https://*.devtunnels.ms/*"
+        "http://*/*",
+        "https://*/*"
       ],
       "js": [
         "inject_url.js"
@@ -49,16 +32,8 @@
     },
     {
       "matches": [
-        "https://app.element.io/*",
-        "https://*.element.io/*",
-        "https://web.telegram.org/*",
-        "https://discord.com/*",
-        "https://*.discord.com/*",
-        "https://openclaw.org/*",
-        "https://*.openclaw.org/*",
-        "https://hermes-ai.org/*",
-        "https://*.hermes-ai.org/*",
-        "https://*.devtunnels.ms/*"
+        "http://*/*",
+        "https://*/*"
       ],
       "js": [
         "content.js",
@@ -75,16 +50,7 @@
         "fonts/svg/dynamic/*.js"
       ],
       "matches": [
-        "https://app.element.io/*",
-        "https://*.element.io/*",
-        "https://web.telegram.org/*",
-        "https://discord.com/*",
-        "https://*.discord.com/*",
-        "https://openclaw.org/*",
-        "https://*.openclaw.org/*",
-        "https://hermes-ai.org/*",
-        "https://*.hermes-ai.org/*",
-        "https://*.devtunnels.ms/*"
+        "<all_urls>"
       ]
     }
   ]
